@@ -141,3 +141,6 @@ li{margin-bottom:10px}
 .pub-download{margin-top:0.8rem}
 .download-btn{display:inline-block;padding:0.4rem 1.2rem;background:var(--panel-bg-alt-2);color:var(--text);text-decoration:none;border-radius:8px;border:1px solid var(--border-strong);font-size:0.85rem;transition:all 0.3s ease}
 .download-btn:hover{background:var(--panel-bg-alt-3);border-color:var(--accent);color:var(--accent);transform:translateY(-2px);box-shadow:0 4px 12px var(--shadow)}
+.profile-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:48px auto 32px}
+.profile-links .contact-btn{width:220px;margin:0;text-align:center}
+.pub-abstract summary{cursor:pointer;color:var(--accent)}

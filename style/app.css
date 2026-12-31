@@ -845,3 +845,7 @@ li {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px var(--shadow);
 }
+/* ===== Academic profile links ===== */
+.profile-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 48px auto 32px; }
+.profile-links .contact-btn { width: 220px; margin: 0; text-align: center; }
+.pub-abstract summary { cursor: pointer; color: var(--accent); }
